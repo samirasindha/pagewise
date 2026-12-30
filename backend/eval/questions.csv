@@ -1,0 +1,35 @@
+id,type,question,expected_document,expected_pages,style
+b01,answerable,What are the three ideas of the cell theory?,Biology Unit 3 Notes,1,direct
+b02,answerable,What is the difference between prokaryotic and eukaryotic cells?,Biology Unit 3 Notes,1,direct
+b03,answerable,Why is the cell membrane called selectively permeable?,Biology Unit 3 Notes,1,direct
+b04,answerable,Which part of the cell produces ATP?,Biology Unit 3 Notes,2,reworded
+b05,answerable,What do ribosomes do?,Biology Unit 3 Notes,2,direct
+b06,answerable,Which organelle packages proteins so they can be shipped out?,Biology Unit 3 Notes,2,reworded
+b07,answerable,How does a cell get rid of worn-out parts?,Biology Unit 3 Notes,2,reworded
+b08,answerable,Why are leaves green?,Biology Unit 3 Notes,3,reworded
+b09,answerable,What structures do plant cells have that animal cells don't?,Biology Unit 3 Notes,3,direct
+b10,answerable,How does water move across a membrane?,Biology Unit 3 Notes,4,reworded
+b11,answerable,What kind of transport needs energy to move things?,Biology Unit 3 Notes,4,reworded
+b12,answerable,How are photosynthesis and cellular respiration connected?,Biology Unit 3 Notes,2;3,two-page
+t01,answerable,When did Texas declare independence from Mexico?,Texas Government Study Guide,1,direct
+t02,answerable,Which battle won Texas its independence?,Texas Government Study Guide,1,reworded
+t03,answerable,What number state is Texas?,Texas Government Study Guide,1,reworded
+t04,answerable,When was the current Texas Constitution adopted?,Texas Government Study Guide,2,direct
+t05,answerable,How do you amend the Texas Constitution?,Texas Government Study Guide,2,direct
+t06,answerable,Why is the Texas Constitution so long and detailed?,Texas Government Study Guide,2,direct
+t07,answerable,How many members are in the Texas House of Representatives?,Texas Government Study Guide,3,direct
+t08,answerable,How often does the Texas Legislature meet?,Texas Government Study Guide,3,direct
+t09,answerable,Who runs the Texas Senate?,Texas Government Study Guide,3,reworded
+t10,answerable,What is a plural executive?,Texas Government Study Guide,4,direct
+t11,answerable,Why is the Texas governor considered weak?,Texas Government Study Guide,4,reworded
+t12,answerable,Which court handles criminal appeals in Texas?,Texas Government Study Guide,4,reworded
+u01,unanswerable,Who won the 1998 World Cup?,,,off-topic
+u02,unanswerable,What's a good recipe for chocolate chip cookies?,,,off-topic
+u03,unanswerable,How do I reset my iPhone?,,,off-topic
+u04,unanswerable,What is the capital of France?,,,off-topic
+u05,unanswerable,How does DNA replication work?,,,trap
+u06,unanswerable,What are the phases of mitosis?,,,trap
+u07,unanswerable,What does the nucleolus do?,,,trap
+u08,unanswerable,Who is the current governor of Texas?,,,trap
+u09,unanswerable,What is the capital of Texas?,,,trap
+u10,unanswerable,How many justices sit on the Texas Supreme Court?,,,trap

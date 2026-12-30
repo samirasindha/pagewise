@@ -1,0 +1,18 @@
+# secrets: never commit these
+.env
+**/.env
+
+# installed packages and build output
+.venv/
+**/.venv/
+node_modules/
+**/node_modules/
+frontend/dist/
+
+# uploaded PDFs and temporary files
+backend/uploads/
+backend/eval/results/progress.jsonl
+__pycache__/
+*.pyc
+.DS_Store
+backend/eval/overnight.log
