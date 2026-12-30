@@ -71,13 +71,15 @@ flowchart LR
 
 ## Privacy and security
 
+> **Status:** the sign-in described below is built and tested, and is being merged into this repo. Until then, the code here runs as a single local user, but every database query is already filtered by user ID, so the privacy rules below are built in.
+
 - Sign-in uses Supabase Auth. The backend verifies every request's token against Supabase's public keys (signature, expiry, audience and issuer), and uses the verified user ID for every database query.
 - Students can only list, search and open their own documents. Asking for someone else's PDF returns the same "not found" as a document that doesn't exist, so IDs can't be probed.
 - Tested: separate accounts can't see each other's documents in the list, in search results or when opening files; expired and forged tokens are rejected.
 
 ## Tech stack
 
-- **Frontend:** React, Vite, Supabase Auth
+- **Frontend:** React, Vite, Supabase Auth (being merged)
 - **Backend:** Python, FastAPI, PyMuPDF, psycopg
 - **Database:** PostgreSQL with pgvector, run in Docker
 - **AI:** Gemini (`gemini-embedding-001` for search, `gemini-3.5-flash` for answers)
